@@ -1,4 +1,4 @@
-# 🧳 국내 여행 추천 프로그램 (Codyssey A1-2)
+# 🧳 국내 여행 추천 프로그램
 
 사용자가 입력한 여행 날짜를 기반으로 **생성형 AI(Google Gemini API)** 와 **국내 지도/장소 검색 API(Kakao Local REST API)** 를 연동하여, 해당 시기에 가기 좋은 여행지를 추천하고 지역별 맛집 정보와 1일 일정을 자동 생성하는 **CLI 기반 Python 프로그램**입니다.
 
@@ -288,7 +288,7 @@ def validate_date(date_string):
 
 ---
 
-## 11. 과제 목표에 대한 설명 (구술 대비 요약)
+## 11. 과제 목표에 대한 설명
 
 ### Q1. REST API의 요청/응답 구조와 GET/POST의 차이는?
 - **GET**: 데이터 조회(Read)에 사용. 파라미터가 URL 쿼리 스트링(`?query=강릉`)으로 전송됨. 이 프로그램의 Kakao Local 장소 검색이 GET 방식.
